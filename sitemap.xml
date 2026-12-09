@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost/mama-cocos/</loc></url>
+  <url><loc>http://localhost/mama-cocos/about.php</loc></url>
+  <url><loc>http://localhost/mama-cocos/products.php</loc></url>
+  <url><loc>http://localhost/mama-cocos/quality.php</loc></url>
+  <url><loc>http://localhost/mama-cocos/export-shipping.php</loc></url>
+  <url><loc>http://localhost/mama-cocos/request-quote.php</loc></url>
+  <url><loc>http://localhost/mama-cocos/contact.php</loc></url>
+</urlset>
